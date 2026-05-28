@@ -1,9 +1,12 @@
 __pycache__/
 *.pyc
-out/
-*.pt
 .venv/
 venv/
 data/raw/
 data/input.txt
 *.log
+
+# Training output: keep the released checkpoint + tokenizer, ignore the rest.
+out/*
+!out/ckpt.pt
+!out/tokenizer.json
